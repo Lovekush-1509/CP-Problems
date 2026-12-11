@@ -234,6 +234,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Lovekush-1509/CP-Problems/tree/main/0002-add-two-numbers/) | Medium |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Lovekush-1509/CP-Problems/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0061-rotate-list](https://github.com/Lovekush-1509/CP-Problems/tree/main/0061-rotate-list/) | Medium |
 | [0146-lru-cache](https://github.com/Lovekush-1509/CP-Problems/tree/main/0146-lru-cache/) | Medium |
 ## Design
@@ -413,6 +414,7 @@
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Lovekush-1509/CP-Problems/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0016-3sum-closest](https://github.com/Lovekush-1509/CP-Problems/tree/main/0016-3sum-closest/) | Medium |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Lovekush-1509/CP-Problems/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0042-trapping-rain-water](https://github.com/Lovekush-1509/CP-Problems/tree/main/0042-trapping-rain-water/) | Hard |
 | [0061-rotate-list](https://github.com/Lovekush-1509/CP-Problems/tree/main/0061-rotate-list/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Lovekush-1509/CP-Problems/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
