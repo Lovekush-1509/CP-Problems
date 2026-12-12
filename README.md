@@ -270,6 +270,7 @@
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Lovekush-1509/CP-Problems/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Lovekush-1509/CP-Problems/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Lovekush-1509/CP-Problems/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Lovekush-1509/CP-Problems/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -281,6 +282,7 @@
 | [2409-count-days-spent-together](https://github.com/Lovekush-1509/CP-Problems/tree/main/2409-count-days-spent-together/) | Easy |
 | [3360-stone-removal-game](https://github.com/Lovekush-1509/CP-Problems/tree/main/3360-stone-removal-game/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Lovekush-1509/CP-Problems/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Lovekush-1509/CP-Problems/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/Lovekush-1509/CP-Problems/tree/main/3886-sum-of-sortable-integers/) | Hard |
 ## Recursion
 | Problem Name | Difficulty |
@@ -311,6 +313,7 @@
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Lovekush-1509/CP-Problems/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3693-climbing-stairs-ii](https://github.com/Lovekush-1509/CP-Problems/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Lovekush-1509/CP-Problems/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Lovekush-1509/CP-Problems/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Lovekush-1509/CP-Problems/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/Lovekush-1509/CP-Problems/tree/main/3886-sum-of-sortable-integers/) | Hard |
 ## Binary Search
@@ -336,6 +339,7 @@
 | [2333-minimum-sum-of-squared-difference](https://github.com/Lovekush-1509/CP-Problems/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Lovekush-1509/CP-Problems/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Lovekush-1509/CP-Problems/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Lovekush-1509/CP-Problems/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/Lovekush-1509/CP-Problems/tree/main/3886-sum-of-sortable-integers/) | Hard |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
