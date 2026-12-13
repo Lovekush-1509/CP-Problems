@@ -195,6 +195,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/Lovekush-1509/CP-Problems/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Lovekush-1509/CP-Problems/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Lovekush-1509/CP-Problems/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1844-replace-all-digits-with-characters](https://github.com/Lovekush-1509/CP-Problems/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Lovekush-1509/CP-Problems/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2409-count-days-spent-together](https://github.com/Lovekush-1509/CP-Problems/tree/main/2409-count-days-spent-together/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Lovekush-1509/CP-Problems/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
