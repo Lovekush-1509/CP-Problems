@@ -256,6 +256,7 @@
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Lovekush-1509/CP-Problems/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Lovekush-1509/CP-Problems/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Lovekush-1509/CP-Problems/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Lovekush-1509/CP-Problems/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3693-climbing-stairs-ii](https://github.com/Lovekush-1509/CP-Problems/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Lovekush-1509/CP-Problems/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Lovekush-1509/CP-Problems/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
@@ -313,6 +314,7 @@
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Lovekush-1509/CP-Problems/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Lovekush-1509/CP-Problems/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/Lovekush-1509/CP-Problems/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Lovekush-1509/CP-Problems/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Lovekush-1509/CP-Problems/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Lovekush-1509/CP-Problems/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Lovekush-1509/CP-Problems/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
@@ -446,6 +448,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3364-minimum-positive-sum-subarray](https://github.com/Lovekush-1509/CP-Problems/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Lovekush-1509/CP-Problems/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -455,4 +458,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Lovekush-1509/CP-Problems/tree/main/0005-longest-palindromic-substring/) | Medium |
+## Li Chao Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Lovekush-1509/CP-Problems/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 <!---LeetCode Topics End-->
