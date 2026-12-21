@@ -197,6 +197,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/Lovekush-1509/CP-Problems/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/Lovekush-1509/CP-Problems/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Lovekush-1509/CP-Problems/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Lovekush-1509/CP-Problems/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Lovekush-1509/CP-Problems/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2409-count-days-spent-together](https://github.com/Lovekush-1509/CP-Problems/tree/main/2409-count-days-spent-together/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Lovekush-1509/CP-Problems/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -256,6 +257,7 @@
 | [0042-trapping-rain-water](https://github.com/Lovekush-1509/CP-Problems/tree/main/0042-trapping-rain-water/) | Hard |
 | [0678-valid-parenthesis-string](https://github.com/Lovekush-1509/CP-Problems/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Lovekush-1509/CP-Problems/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Lovekush-1509/CP-Problems/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Lovekush-1509/CP-Problems/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Lovekush-1509/CP-Problems/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Lovekush-1509/CP-Problems/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
