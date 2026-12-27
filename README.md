@@ -204,6 +204,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Lovekush-1509/CP-Problems/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Lovekush-1509/CP-Problems/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Lovekush-1509/CP-Problems/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Lovekush-1509/CP-Problems/tree/main/3894-traffic-signal-color/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -299,6 +300,7 @@
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Lovekush-1509/CP-Problems/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Lovekush-1509/CP-Problems/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/Lovekush-1509/CP-Problems/tree/main/3886-sum-of-sortable-integers/) | Hard |
+| [3894-traffic-signal-color](https://github.com/Lovekush-1509/CP-Problems/tree/main/3894-traffic-signal-color/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -473,6 +475,7 @@
 | ------- | ------- |
 | [3360-stone-removal-game](https://github.com/Lovekush-1509/CP-Problems/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Lovekush-1509/CP-Problems/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Lovekush-1509/CP-Problems/tree/main/3894-traffic-signal-color/) | Easy |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
