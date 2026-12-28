@@ -340,6 +340,7 @@
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Lovekush-1509/CP-Problems/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Lovekush-1509/CP-Problems/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/Lovekush-1509/CP-Problems/tree/main/3886-sum-of-sortable-integers/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Lovekush-1509/CP-Problems/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -470,6 +471,7 @@
 | ------- | ------- |
 | [3364-minimum-positive-sum-subarray](https://github.com/Lovekush-1509/CP-Problems/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Lovekush-1509/CP-Problems/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Lovekush-1509/CP-Problems/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
