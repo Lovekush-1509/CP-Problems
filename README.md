@@ -195,6 +195,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/Lovekush-1509/CP-Problems/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Lovekush-1509/CP-Problems/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Lovekush-1509/CP-Problems/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/Lovekush-1509/CP-Problems/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/Lovekush-1509/CP-Problems/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Lovekush-1509/CP-Problems/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Lovekush-1509/CP-Problems/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
@@ -235,6 +236,7 @@
 | [0012-integer-to-roman](https://github.com/Lovekush-1509/CP-Problems/tree/main/0012-integer-to-roman/) | Medium |
 | [0146-lru-cache](https://github.com/Lovekush-1509/CP-Problems/tree/main/0146-lru-cache/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Lovekush-1509/CP-Problems/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/Lovekush-1509/CP-Problems/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Lovekush-1509/CP-Problems/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/Lovekush-1509/CP-Problems/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Lovekush-1509/CP-Problems/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
